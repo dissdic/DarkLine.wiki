@@ -1,2 +1,1 @@
-Welcome to the DarkLine wiki!
-开发中
+# 开发中
